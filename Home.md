@@ -15,6 +15,6 @@ sudo modprobe w1-therm
 * Edit **rules.json** to set time and temperature you desire.
 * Run the programm:
 ```
-sudo java -jar scheduled-thermostat.jar > sudo.log
+nohup sudo java -jar scheduled-thermostat.jar > /dev/null 2>&1 &
 ```
 
