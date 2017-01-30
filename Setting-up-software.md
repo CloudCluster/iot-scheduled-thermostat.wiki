@@ -27,7 +27,7 @@ nohup sudo java -jar /home/pi/scheduled-thermostat.jar > /dev/null 2>&1 &
 tail -f /opt/ccio-rpi-sth/logs/ccio.log
 ```
 
-## Connecting to a cloud
+# Connecting to a cloud
 
 The software could pull the **rules.json** from Amazon S3 bucket. If you don't have Amazon AWS account yet, just [register here](https://aws.amazon.com/free/), it is free.
 
