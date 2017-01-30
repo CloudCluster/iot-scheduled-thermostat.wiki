@@ -10,10 +10,14 @@ dtoverlay=w1-gpio
 sudo modprobe w1-gpio
 sudo modprobe w1-therm
 ```
+* Build the project using maven:
+```
+mvn clean install
+```
 * Copy **scheduled-thermostat.jar** from target folder to **/home/pi** on your Raspberry Pi.
 * Copy **rpi-sth-logback.xml** and **rules.json** files to **/opt/ccio-rpi-sth** folder on your Raspberry Pi.
 * Edit **rules.json** to set time and temperature you desire.
-* Add this line to **/etc/rc.local**:
+* Add this line to **/etc/rc.local** to make sure the program runs when Raspberry PI is restarted:
 ```
 nohup sudo java -jar scheduled-thermostat.jar > /dev/null 2>&1 &
 ```
@@ -22,3 +26,21 @@ nohup sudo java -jar scheduled-thermostat.jar > /dev/null 2>&1 &
 ```
 tail -f /opt/ccio-rpi-sth/logs/ccio.log
 ```
+
+## Connecting to a cloud
+
+The software could pull the **rules.json** from Amazon S3 bucket. If you don't have Amazon AWS account yet, just [register here](https://aws.amazon.com/free/), it is free.
+
+* Sign in to AWS Console
+* Go to **My Security Credentials**
+* Create an Access Key. An Access Key consist from 2 parts: Access Key ID and Secret Access Key, copy both of them.
+* Create a file on your Raspberry PI: **/opt/ccio-rpi-sth/aws.credentials**:
+```
+[default]
+aws_access_key_id={put your Access Key ID here}
+aws_secret_access_key={put your Secret Access Key here}
+```
+* Create AWS S3 bucket named **iot-scheduled-thermostat**
+* Upload your **rules.json** files into the bucket. Now you can change the rules from any location outside of you house, and the program pick up the changes automatically.
+
+Double check if everything works, put everything together into nice case, plug in your heater and enjoy the comfort of your warm room.
