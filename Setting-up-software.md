@@ -43,6 +43,6 @@ aws_secret_access_key={put your Secret Access Key here}
 * Create AWS S3 bucket named **iot-scheduled-thermostat**
 * Upload your **rules.json** files into the bucket. Now you can change the rules from any location outside of you house, and the program pick up the changes automatically.
 
-Double check if everything works, put everything together into nice case, plug in your heater and enjoy the comfort of your warm room.
+Double check if everything works, put everything together into a nice case, make sure you exposed the temperature sensor outside the case, plug in your heater and enjoy the comfort of your room.
 
 ![In a box](https://github.com/CloudCluster/iot-scheduled-thermostat/blob/master/src/test/resources/20170129_165905.jpg)
