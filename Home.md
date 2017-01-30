@@ -7,6 +7,6 @@ So, here is a solution - IoT Scheduled Thermostat based on [Raspberry Pi 3B](htt
 The project consist of two parts:
 
 1. [Hardware setup](Hardware setup)
-2. Software installation
+2. [Software installation](Setting-up-software)
 
 Hope you enjoy it, and [let us know](http://cloudcluster.io/#contact) how it worked out for you.
