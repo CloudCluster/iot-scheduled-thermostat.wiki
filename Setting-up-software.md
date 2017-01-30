@@ -10,7 +10,7 @@ dtoverlay=w1-gpio
 sudo modprobe w1-gpio
 sudo modprobe w1-therm
 ```
-* Build the project using maven:
+* Pull [the project](https://github.com/CloudCluster/iot-scheduled-thermostat) from GitHub, build it using maven:
 ```
 mvn clean install
 ```
