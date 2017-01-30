@@ -4,6 +4,6 @@ To read temperature we'll need a DS18B20 Digital temperature sensor, it is conne
 
 ![Schematics](https://github.com/CloudCluster/iot-scheduled-thermostat/blob/master/src/test/resources/New%20Doc%202017-01-29.jpg)
 
-Once everything is connected, continue to [software installation](Software installation).
+Once everything is connected, continue to [software installation](Setting-up-software).
 
 ![Prototype](https://github.com/CloudCluster/iot-scheduled-thermostat/blob/master/src/test/resources/20170129_142854.jpg)
