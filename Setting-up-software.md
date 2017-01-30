@@ -19,7 +19,7 @@ mvn clean install
 * Edit **rules.json** to set time and temperature you desire.
 * Add this line to **/etc/rc.local** to make sure the program runs when Raspberry PI is restarted:
 ```
-nohup sudo java -jar scheduled-thermostat.jar > /dev/null 2>&1 &
+nohup sudo java -jar /home/pi/scheduled-thermostat.jar > /dev/null 2>&1 &
 ```
 * Restart the Pi.
 * See logs:
